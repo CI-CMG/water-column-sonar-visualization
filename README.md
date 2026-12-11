@@ -62,3 +62,6 @@ _Make sure to increase x by one every time. Will reset when a new month starts (
 If you forget to tag a push use the following command:
 
 `git tag -a v25.9.x [(part of or all) commit checksum] -m "Releasing v25.9.x"`
+
+# HB0707 Zoomable Cruise:
+https://hb0707.s3.us-east-1.amazonaws.com/index.html
